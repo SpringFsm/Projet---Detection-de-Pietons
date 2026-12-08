@@ -1,0 +1,14 @@
+# Environnements virtuels
+.venv/
+.venv_yolo/
+venv/
+env/
+
+# Fichiers cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Poids pré-entraînés téléchargés à la volée (ex: yolov8n.pt)
+*.pt
+!runs/**/weights/*.pt

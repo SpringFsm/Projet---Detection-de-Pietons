@@ -1,0 +1,18 @@
+{
+  "ultralytics_version": "8.4.230",
+  "torch_version": "2.15.0+cpu",
+  "weights_init": "yolov8n.pt",
+  "dataset_yaml": "C:\\Users\\Spring\\Documents\\Ecole\\DeepLearning\\Projet---Detection-de-Pietons\\yolo_export\\mot15_pedestrian.yaml",
+  "imgsz": 640,
+  "epochs_requested": 5,
+  "batch_size": 16,
+  "seed": 42,
+  "total_params": 3157200,
+  "trainable_params": 0,
+  "elapsed_minutes": 30.807,
+  "max_time_minutes_budget": 30.0,
+  "best_checkpoint": "C:\\Users\\Spring\\Documents\\Ecole\\DeepLearning\\Projet---Detection-de-Pietons\\runs\\detect\\runs\\mot15_pedestrian\\initial_seed42\\weights\\best.pt",
+  "last_checkpoint": "C:\\Users\\Spring\\Documents\\Ecole\\DeepLearning\\Projet---Detection-de-Pietons\\runs\\detect\\runs\\mot15_pedestrian\\initial_seed42\\weights\\last.pt",
+  "history_csv": "C:\\Users\\Spring\\Documents\\Ecole\\DeepLearning\\Projet---Detection-de-Pietons\\runs\\detect\\runs\\mot15_pedestrian\\initial_seed42\\results.csv",
+  "save_dir": "C:\\Users\\Spring\\Documents\\Ecole\\DeepLearning\\Projet---Detection-de-Pietons\\runs\\detect\\runs\\mot15_pedestrian\\initial_seed42"
+}

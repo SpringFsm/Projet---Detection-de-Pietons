@@ -1,0 +1,7 @@
+path: C:\Users\Spring\Documents\Ecole\DeepLearning\Projet---Detection-de-Pietons\yolo_export
+train: C:\Users\Spring\Documents\Ecole\DeepLearning\Projet---Detection-de-Pietons\yolo_export\splits\train_linked.txt
+val: C:\Users\Spring\Documents\Ecole\DeepLearning\Projet---Detection-de-Pietons\yolo_export\splits\val_linked.txt
+test: C:\Users\Spring\Documents\Ecole\DeepLearning\Projet---Detection-de-Pietons\yolo_export\splits\test_linked.txt
+nc: 1
+names:
+  0: pedestrian
