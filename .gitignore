@@ -27,3 +27,6 @@ runs/**
 
 runs/eval_section9/error_examples/*
 !runs/eval_section9/error_examples/summary_errors_test.png
+
+runs/eval_section10/*
+!runs/eval_section10/eth_ucy_qualitative_grid.png
