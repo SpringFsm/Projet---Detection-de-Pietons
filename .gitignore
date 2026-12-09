@@ -9,6 +9,18 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Poids pré-entraînés téléchargés à la volée (ex: yolov8n.pt)
-*.pt
-!runs/**/weights/*.pt
+# Ignorer tout dans runs/
+runs/**
+
+# Réautoriser uniquement les dossiers parents jusqu'aux runs
+!runs/
+!runs/**/
+
+# Conserver uniquement les images affichées dans le notebook
+!runs/**/results.png
+!runs/**/confusion_matrix.png
+!runs/**/confusion_matrix_normalized.png
+!runs/**/BoxPR_curve.png
+!runs/**/PR_curve.png
+!runs/**/val_batch0_pred.jpg
+!runs/**/val_batch0_labels.jpg
