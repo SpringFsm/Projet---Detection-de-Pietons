@@ -24,3 +24,6 @@ runs/**
 !runs/**/PR_curve.png
 !runs/**/val_batch0_pred.jpg
 !runs/**/val_batch0_labels.jpg
+
+runs/eval_section9/error_examples/*
+!runs/eval_section9/error_examples/summary_errors_test.png
